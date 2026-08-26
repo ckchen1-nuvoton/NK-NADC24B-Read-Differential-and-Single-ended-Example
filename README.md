@@ -2,7 +2,6 @@
 ## 💻 Development Environment
 
 - **MCU:** Nuvoton NuMicro® M251 Series
-- **CPU Core:** Arm® Cortex®-M23
 - **External ADC:** Nuvoton NADC24B 24-bit Delta-Sigma ADC
 - **Communication Interface:** SPI
 - **Debug Interface:** UART0
