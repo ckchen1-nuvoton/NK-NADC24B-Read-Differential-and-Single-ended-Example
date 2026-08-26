@@ -38,18 +38,6 @@
 
 ## 📟 Example UART Output
 
-```text
-NADC24B Differential and Single-Ended Input Example
-
-Differential Mode:
-Raw ADC Data = 125460
-Input Voltage = 0.035900 V
-
-Single-Ended Mode:
-Raw ADC Data = 1048576
-Input Voltage = 0.300000 V
-```
-
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/fc5667cf-d2db-4a52-86ee-bc2ceac3e2b7" />
 
 
